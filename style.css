@@ -1,0 +1,47 @@
+/* ===============================
+   Global Styles
+   =============================== */
+/* Apply default font, padding, and smooth transition for theme switch */
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  transition: background 0.3s, color 0.3s; /* smooth fade effect */
+}
+
+/* ===============================
+   Dark Mode Styles
+   =============================== */
+/* Activated when <body> has "dark-mode" class */
+.dark-mode {
+  background: #121212; /* dark background */
+  color: #fff;         /* light text */
+}
+
+/* ===============================
+   Button Styles
+   =============================== */
+/* General button design for all interactive buttons */
+button {
+  margin: 5px;          /* small spacing between buttons */
+  padding: 8px 12px;    /* space inside button */
+  cursor: pointer;      /* pointer cursor on hover */
+}
+
+/* ===============================
+   FAQ Section
+   =============================== */
+/* Initially hide answers, show only questions */
+.faq-answer {
+  display: none;         /* hidden by default */
+  margin-left: 15px;     /* indent answers for clarity */
+  color: #444;           /* slightly muted text color */
+}
+
+/* ===============================
+   Error Messages
+   =============================== */
+/* Displayed under each input field when invalid */
+.error {
+  color: red;            /* red text to highlight errors */
+  font-size: 0.9em;      /* slightly smaller than normal text */
+}

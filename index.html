@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Web Page</title>
+  <!-- Link external CSS for styling -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🌟 Interactive Web Assignment</h1>
+
+  <!-- ============================= -->
+  <!-- Part 1: Light/Dark Mode Toggle -->
+  <!-- A button that switches the page theme -->
+  <!-- ============================= -->
+  <section>
+    <h2>Theme Toggle</h2>
+    <button id="themeToggle">Switch to Dark Mode</button>
+  </section>
+
+  <!-- ============================= -->
+  <!-- Part 2: Counter Feature -->
+  <!-- Buttons to increase, decrease, and reset a number -->
+  <!-- ============================= -->
+  <section>
+    <h2>Counter Game 🎮</h2>
+    <p>Count: <span id="counterValue">0</span></p>
+    <button id="increaseBtn">Increase</button>
+    <button id="decreaseBtn">Decrease</button>
+    <button id="resetBtn">Reset</button>
+  </section>
+
+  <!-- ============================= -->
+  <!-- Part 2: FAQ Section -->
+  <!-- Collapsible answers that toggle on click -->
+  <!-- ============================= -->
+  <section>
+    <h2>FAQ ❓</h2>
+    <div class="faq">
+      <h3 class="faq-question">What is JavaScript?</h3>
+      <p class="faq-answer">JavaScript makes web pages dynamic and interactive.</p>
+    </div>
+    <div class="faq">
+      <h3 class="faq-question">What is DOM?</h3>
+      <p class="faq-answer">DOM stands for Document Object Model. It represents the structure of a webpage.</p>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- Part 3: Signup Form -->
+  <!-- Includes validation for name, email, and password -->
+  <!-- ============================= -->
+  <section>
+    <h2>Signup Form</h2>
+    <form id="signupForm">
+      <!-- Name Field -->
+      <label>Name: <input type="text" id="name"></label>
+      <small class="error" id="nameError"></small><br>
+
+      <!-- Email Field -->
+      <label>Email: <input type="text" id="email"></label>
+      <small class="error" id="emailError"></small><br>
+
+      <!-- Password Field -->
+      <label>Password: <input type="password" id="password"></label>
+      <small class="error" id="passwordError"></small><br>
+
+      <!-- Submit Button -->
+      <button type="submit">Submit</button>
+    </form>
+    <!-- Feedback message will appear here -->
+    <p id="formMessage"></p>
+  </section>
+
+  <!-- Link external JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
